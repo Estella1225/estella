@@ -1,0 +1,102 @@
+{
+  "countries": [
+    {
+      "code": "KHM",
+      "name": "Cambodia",
+      "aliases": ["Cambodia", "KHM", "Khmer"],
+      "facilities": [
+        {
+          "clinic_name": "Royal Phnom Penh Eye Unit",
+          "facility_category": "Tertiary",
+          "services_provided": ["Cataract", "Retina"],
+          "location": "Phnom Penh, Cambodia",
+          "last_updated": "2025-08-15T00:00:00Z"
+        },
+        {
+          "clinic_name": "Siem Reap Eye Clinic",
+          "facility_category": "Secondary",
+          "services_provided": ["Cataract"],
+          "location": "Siem Reap, Cambodia",
+          "last_updated": "2025-08-15T00:00:00Z"
+        },
+        {
+          "clinic_name": "Kampong Cham Vision Center",
+          "facility_category": "Primary",
+          "services_provided": ["Screening", "Refraction"],
+          "location": "Kampong Cham, Cambodia",
+          "last_updated": "2025-08-15T00:00:00Z"
+        },
+        {
+          "clinic_name": "Kratie Provincial Hospital Eye Dept.",
+          "facility_category": "Secondary",
+          "services_provided": ["Cataract"],
+          "location": "Kratie, Cambodia",
+          "last_updated": "2025-08-15T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "code": "BGD",
+      "name": "Bangladesh",
+      "aliases": ["Bangladesh", "BGD"],
+      "facilities": [
+        {
+          "clinic_name": "Dhaka Eye Hospital",
+          "facility_category": "Tertiary",
+          "services_provided": ["Cataract", "Retina", "Glaucoma"],
+          "location": "Dhaka, Bangladesh",
+          "last_updated": "2025-07-20T00:00:00Z"
+        },
+        {
+          "clinic_name": "Chittagong Vision Centre",
+          "facility_category": "Secondary",
+          "services_provided": ["Cataract", "Pediatric"],
+          "location": "Chattogram, Bangladesh",
+          "last_updated": "2025-07-20T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "code": "ETH",
+      "name": "Ethiopia",
+      "aliases": ["Ethiopia", "ETH"],
+      "facilities": [
+        {
+          "clinic_name": "Addis Ababa Eye Care Center",
+          "facility_category": "Secondary",
+          "services_provided": ["Cataract", "Glaucoma"],
+          "location": "Addis Ababa, Ethiopia",
+          "last_updated": "2025-06-30T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "code": "KEN",
+      "name": "Kenya",
+      "aliases": ["Kenya", "KEN"],
+      "facilities": [
+        {
+          "clinic_name": "Nairobi National Eye Hospital",
+          "facility_category": "Tertiary",
+          "services_provided": ["Cataract", "Retina", "Glaucoma", "Pediatric"],
+          "location": "Nairobi, Kenya",
+          "last_updated": "2025-08-02T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "code": "NGA",
+      "name": "Nigeria",
+      "aliases": ["Nigeria", "NGA"],
+      "facilities": [
+        {
+          "clinic_name": "Abuja Eye Centre",
+          "facility_category": "Secondary",
+          "services_provided": ["Cataract", "Glaucoma"],
+          "location": "Abuja, Nigeria",
+          "last_updated": "2025-05-18T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
